@@ -1,0 +1,49 @@
+Planned 15. Create pagination system
+
+Planned 16. Create web pages:
+- Home
+- Login
+- Register
+- Homework List
+- Homework Details
+- Submit Solution
+- Solution Details
+- Admin Dashboard
+- User Profile
+
+Planned 17. Create recursive comments UI
+
+Planned 18. Implement solution types:
+- TEXT
+- SQL
+- FILE
+- IMAGE
+
+Planned 19. Configure Cloudflare R2 uploads
+
+Planned 20. Create mobile Expo app
+
+Planned 21. Connect mobile app to REST API
+
+Planned 22. Add scalability support:
+- pagination
+- indexes
+- 10k seed records
+
+Planned 23. Deploy project:
+- Vercel/Netlify
+- Neon PostgreSQL
+- Expo Web
+
+Planned 24. Create documentation:
+- README
+- setup guide
+- architecture
+- database diagram
+- deployment guide
+
+Planned 25. Complete GitHub requirements:
+- minimum 15 commits
+- commits across at least 3 different days
+
+-------------------
